@@ -4,7 +4,7 @@
 **Author:** Agustin Guevara-Cogorno <br />
 **Advisors** Hugo Alatrista-Salas and Miguel Nuñez-del-Prado <br />
 **Maintainer:** Yoshitomi Maehara Aliaga <br />
-**Contact Details:** halatrista@utec.edu.pe <br />
+**Contact Details:** hugo.alatrista_salas@devinci.fr <br />
 **Institution:** Pontificia Universidad Católica del Perú (PUCP) / Universidad de Ingeniería y Tecnología (UTEC)
 <br />
 
