@@ -5,7 +5,7 @@
 **Advisors** Hugo Alatrista-Salas and Miguel Nuñez-del-Prado <br />
 **Maintainer:** Yoshitomi Maehara Aliaga <br />
 **Contact Details:** hugo.alatrista_salas@devinci.fr <br />
-**Institution:** Pontificia Universidad Católica del Perú (PUCP) / Universidad de Ingeniería y Tecnología (UTEC)
+**Institution:** Pontificia Universidad Católica del Perú (PUCP)
 <br />
 
 **Note:** use Python 2.7.*
