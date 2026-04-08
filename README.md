@@ -1,4 +1,4 @@
-# WinCOPPER
+# 🩺 WinCOPPER
 
 ## Created by
 **Author:** Agustin Guevara-Cogorno <br />
