@@ -1,6 +1,6 @@
 # 🩺 WinCOPPER
 
-## Created by
+## About
 **Author:** Agustin Guevara-Cogorno <br />
 **Advisors** Hugo Alatrista-Salas and Miguel Nuñez-del-Prado <br />
 **Maintainer:** Yoshitomi Maehara Aliaga <br />
